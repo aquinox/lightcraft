@@ -1,0 +1,42 @@
+LightCraft 0.23, unofficial test build: Exposure process 22, Missing Photos, Find Missing Photos on Other Drives
+===============================================================================================================
+
+Unofficial build, based on LightCraft by the ArtCraft team (https://github.com/storytold/lightcraft).
+This is not an official release and is not made or supported by the ArtCraft team: please report
+problems here, not to the official project.
+
+This is LightCraft 0.23.0 (development version of 16 December 2026) with three pull requests that
+are not merged yet:
+
+- #5816, Exposure on a JPEG, PNG or TIFF (rendering process 22): raising Exposure brightens the
+  shadows and midtones by the full amount and eases the highlights towards white instead of
+  clipping them. A brush or mask's own Exposure does the same. Raws and darkening are as before.
+- #4701, File > Find Missing Photos on Other Drives: a missing photo is looked for at the same path
+  on the other drives (another drive letter, or another disk under /media, /run/media, /mnt or
+  /Volumes; a library made on Windows also finds its photos on a Linux disk). A file found there is
+  relinked only on proof that it is the photo: its content matches, or both its size and the capture
+  time in its header do. Anything else is listed for you to check, never guessed. One undo step.
+  Settings > General > Missing photos: run it automatically after a Lightroom catalog import, and
+  the full content check (both on by default; without the full check it never reads a whole file).
+  On Windows, an empty card reader no longer pops up a "No Disk" message during the search.
+- #4836, File > Missing Photos...: every missing photo in one window. Replace the beginning of their
+  paths (another drive letter, or a Windows library's paths on a Linux disk) or type a new path for
+  a photo, check, and relink the ticked ones in one undo step.
+
+Getting started
+---------------
+Windows: unzip and run lightcraft.exe. No installation needed.
+Linux:   make the .AppImage file executable (right-click > Properties > "Allow executing as program",
+         or: chmod +x file.AppImage) and run it.
+
+Good to know
+------------
+- Back up your library folder before you open an existing library with this build, so you can go
+  back to an earlier version if you need to.
+- New photos (and Reset) use process 22. Photos you already edited keep their look until you choose
+  Photo > Update to Current Process (works on a whole selection at once, and undoes in one step).
+- Photos edited with the earlier unofficial build on its processes V11 or V12: this version doesn't
+  know those two and renders them as process 10, so they can look different. Photo > Update to
+  Current Process moves them to process 22.
+- The Light slider range of ±200 from the earlier "200" variant is not in this build.
+- If LightCraft offers to update to a new official version, that replaces this build.
