@@ -142,6 +142,8 @@ const LAYOUT: &[(&str, &[&str])] = &[
             "file.restoreLibrary",
             "file.findMissing",
             "file.findMissingOnOtherDrives",
+
+            "file.missingPhotos",
             "library.compact",
             "---",
             "dialog.newAlbum",
